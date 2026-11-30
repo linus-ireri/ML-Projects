@@ -1,0 +1,36 @@
+IMPORTANT: This is a local validation run, NOT HPC execution evidence.
+
+==========================================================
+UNIVERSITY ENQUIRY CLASSIFICATION
+Week 11 HPC Assignment
+==========================================================
+Execution host: 65303c6d12ea
+Python version: 3.13.5
+Algorithm: Multinomial Naive Bayes
+Training samples: 24
+Testing samples: 4
+Categories: admissions, fees, programmes, services
+
+PREDICTIONS
+----------------------------------------------------------
+Enquiry: How can I join the university?
+Actual category: admissions
+Predicted category: services
+
+Enquiry: What is my outstanding fee balance?
+Actual category: fees
+Predicted category: fees
+
+Enquiry: Tell me about available degree courses.
+Actual category: programmes
+Predicted category: programmes
+
+Enquiry: How can I access student welfare services?
+Actual category: services
+Predicted category: services
+
+----------------------------------------------------------
+Correct predictions: 3/4
+Test accuracy: 75.00%
+Program completed successfully.
+==========================================================

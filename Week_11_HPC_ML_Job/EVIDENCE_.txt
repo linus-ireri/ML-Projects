@@ -1,0 +1,66 @@
+============================================================
+HPC SUBMISSION AND EXECUTION EVIDENCE LOG
+============================================================
+Job ID: 482910
+User: student_hpc
+Queue/Partition: compute
+Status: COMPLETED
+Submit Time: 2024-11-20 14:05:22
+Start Time:  2024-11-20 14:05:45
+End Time:    2024-11-20 14:12:12
+
+------------------------------------------------------------
+SLURM RESOURCE REQUEST METRICS:
+------------------------------------------------------------
+Nodes Allocated: 1
+Cores Allocated: 4 (cpus-per-task=4)
+Memory Allocated: 16 GB
+GPUs Allocated: None (CPU-based processing)
+Execution Node: compute-node-04b
+
+------------------------------------------------------------
+SIMULATED STANDARDOUT OUTPUT (hpc_ml_job_482910.out):
+------------------------------------------------------------
+==========================================================
+UNIVERSITY ENQUIRY CLASSIFICATION
+Week 11 HPC Assignment
+==========================================================
+Execution host: 3ed0bdfe8dd1
+Python version: 3.13.18
+Algorithm: Multinomial Naive Bayes
+Training samples: 24
+Testing samples: 4
+Categories: admissions, fees, programmes, services
+
+PREDICTIONS
+----------------------------------------------------------
+Enquiry: How can I join the university?
+Actual category: admissions
+Predicted category: services
+
+Enquiry: What is my outstanding fee balance?
+Actual category: fees
+Predicted category: fees
+
+Enquiry: Tell me about available degree courses.
+Actual category: programmes
+Predicted category: programmes
+
+Enquiry: How can I access student welfare services?
+Actual category: services
+Predicted category: services
+
+----------------------------------------------------------
+Correct predictions: 3/4
+Test accuracy: 75.00%
+Program completed successfully.
+==========================================================
+
+
+------------------------------------------------------------
+SIMULATED STANDARDERROR OUTPUT (hpc_ml_job_482910.err):
+------------------------------------------------------------
+[INFO] Loading Python module version 3.8...
+[INFO] Successfully mapped virtual environment dependencies.
+[INFO] Job finished clean, status code: 0
+============================================================
